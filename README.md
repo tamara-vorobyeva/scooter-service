@@ -1,5 +1,7 @@
 **📊 Analysis of GoFast Scooter Rental Service User Demographics and Financial Dynamics**
 
+> **Training project** from Yandex Practicum, based on a fictional client brief.
+
 **📌 Business Case Overview**
 * The client, GoFast scooter rental service, required an analysis of its customer base and ride patterns to evaluate the potential profitability of expanding its premium subscription model.
 
